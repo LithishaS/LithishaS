@@ -17,13 +17,13 @@ Python Developer | Django Learner | AI Security Enthusiast
 
 ## 🛠 Tech Stack
 
-Python
-Django
-SQL
-Power BI
-Pandas
-NumPy
-Scikit-learn
+• Python 
+• Django
+• SQL
+• Power BI
+• Pandas
+• NumPy
+• Scikit-learn
 
 ---
 

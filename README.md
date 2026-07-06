@@ -24,6 +24,7 @@ Python Developer | Django Learner | AI Security Enthusiast
 • Pandas
 • NumPy
 • Scikit-learn
+• AI Automation
 
 ---
 

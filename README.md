@@ -43,7 +43,7 @@ Python Developer | Django Learner | AI Security Enthusiast
 
 LinkedIn - www.linkedin.com/in/lithisha-s-775740319
 
-Email - lithusathya1145@gmail.com
+Email - lithishas11@gmail.com
 
 <!--
 **LithishaS/LithishaS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
